@@ -1,0 +1,455 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #2b3b57;
+    line-height: 1.6;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    
+    background-color: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #243b64;
+}
+
+.logo span {
+    color: #4778e8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #526078;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #4778e8;
+}
+
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome {
+    margin-bottom: 35px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    color: #243b64;
+    margin-bottom: 5px;
+}
+
+.welcome p {
+    color: #7b8496;
+    font-size: 16px;
+}
+
+
+/* HEADINGS */
+
+h2 {
+    color: #243b64;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.section-description {
+    color: #7b8496;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+
+/* DASHBOARD CARDS */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    border-left: 5px solid;
+}
+
+.stat-card p {
+    font-size: 15px;
+    color: #7b8496;
+    margin-bottom: 10px;
+}
+
+.stat-card h3 {
+    font-size: 32px;
+    color: #243b64;
+}
+
+.blue {
+    border-color: #4778e8;
+}
+
+.orange {
+    border-color: #f59e0b;
+}
+
+.green {
+    border-color: #16a36a;
+}
+
+.red {
+    border-color: #e05252;
+}
+
+
+/* SECTION CARDS */
+
+.section-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+
+/* ADD APPLICATION FORM */
+
+.application-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #39465c;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce2ec;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4778e8;
+    box-shadow: 0 0 0 3px rgba(71,120,232,0.1);
+}
+
+
+/* BUTTONS */
+
+.primary-btn {
+    background-color: #4778e8;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #315fc5;
+}
+
+.application-form .primary-btn {
+    width: fit-content;
+    grid-column: 1 / -1;
+}
+
+
+/* SEARCH AND FILTER */
+
+.filter-form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.filter-form input,
+.filter-form select {
+    padding: 12px;
+    border: 1px solid #dce2ec;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.filter-form input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-form select {
+    min-width: 160px;
+}
+
+.clear-btn {
+    color: #4778e8;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+}
+
+
+/* APPLICATION CARDS */
+
+.applications-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.job-card {
+    border: 1px solid #e8edf5;
+    border-radius: 12px;
+    padding: 22px;
+    background: #ffffff;
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    transform: translateY(-3px);
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.job-header h3 {
+    font-size: 20px;
+    color: #243b64;
+}
+
+.job-role {
+    color: #7b8496;
+    font-size: 15px;
+}
+
+.job-details p {
+    margin: 9px 0;
+    font-size: 15px;
+    color: #526078;
+}
+
+
+/* STATUS LABELS */
+
+.status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.applied {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.review {
+    background: #f3e8ff;
+    color: #7e22ce;
+}
+
+.interview {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.selected {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.rejected {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* EDIT AND DELETE BUTTONS */
+
+.job-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.edit-btn {
+    background-color: #e8efff;
+    color: #315fc5;
+    padding: 9px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.delete-btn {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    padding: 9px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.edit-btn:hover {
+    background-color: #d7e3ff;
+}
+
+.delete-btn:hover {
+    background-color: #fecaca;
+}
+
+
+/* EMPTY STATE */
+
+.empty-state {
+    text-align: center;
+    padding: 35px;
+    background: #f8faff;
+    border-radius: 10px;
+}
+
+.empty-state h3 {
+    color: #243b64;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    color: #7b8496;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #7b8496;
+    font-size: 14px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .applications-list {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .application-form {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .section-card {
+        padding: 20px;
+    }
+
+    .welcome h1 {
+        font-size: 24px;
+    }
+
+}

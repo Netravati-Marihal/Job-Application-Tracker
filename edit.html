@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Application | JobTrack</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">JobTrack<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="{{ url_for('home') }}">Dashboard</a>
+            <a href="{{ url_for('home') }}">My Applications</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="welcome">
+            <h1>Edit Job Application</h1>
+            <p>Update your job application details below.</p>
+        </div>
+
+        <div class="section-card">
+
+            <h2>Application Details</h2>
+            <p class="section-description">
+                Make changes to your saved application.
+            </p>
+
+            <form method="POST" class="application-form">
+
+                <div class="form-group">
+                    <label>Company Name</label>
+                    <input type="text" name="company_name"
+                    value="{{ application['company_name'] }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Job Role</label>
+                    <input type="text" name="job_role"
+                    value="{{ application['job_role'] }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Location</label>
+                    <input type="text" name="location"
+                    value="{{ application['location'] }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Job Type</label>
+                    <select name="job_type" required>
+                        <option value="Internship" {% if application['job_type'] == 'Internship' %}selected{% endif %}>Internship</option>
+                        <option value="Full Time" {% if application['job_type'] == 'Full Time' %}selected{% endif %}>Full Time</option>
+                        <option value="Part Time" {% if application['job_type'] == 'Part Time' %}selected{% endif %}>Part Time</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Salary / Stipend</label>
+                    <input type="text" name="salary"
+                    value="{{ application['salary'] or '' }}">
+                </div>
+
+                <div class="form-group">
+                    <label>Application Status</label>
+                    <select name="status" required>
+                        <option value="Applied" {% if application['status'] == 'Applied' %}selected{% endif %}>Applied</option>
+                        <option value="Under Review" {% if application['status'] == 'Under Review' %}selected{% endif %}>Under Review</option>
+                        <option value="Interview Scheduled" {% if application['status'] == 'Interview Scheduled' %}selected{% endif %}>Interview Scheduled</option>
+                        <option value="Selected" {% if application['status'] == 'Selected' %}selected{% endif %}>Selected</option>
+                        <option value="Rejected" {% if application['status'] == 'Rejected' %}selected{% endif %}>Rejected</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Save Changes
+                </button>
+
+                <a href="{{ url_for('home') }}" class="clear-btn">
+                    Cancel and Go Back
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 JobTrack. Manage your career journey.
+    </footer>
+
+</body>
+</html>
